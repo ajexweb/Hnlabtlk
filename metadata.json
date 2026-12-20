@@ -1,0 +1,6 @@
+{
+  "name": "Hindustan Laboratory",
+  "description": "Trusted medical diagnostic and pathology laboratory in Thalarka, Hanumangarh, Rajasthan since 2002. DMLT/CMLT certified testing, CBC, fever profiles, LFT, KFT, urine routine, home sample collection, and outsourced specialty tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
